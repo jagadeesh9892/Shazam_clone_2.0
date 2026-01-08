@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+*.jar
+*.class
+
+# Build outputs
+dist/
+target/
+build/
+*.o
+*.so
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment
+.env
+.env.local
